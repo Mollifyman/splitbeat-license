@@ -1,5 +1,5 @@
 {
- "version": "2.2.2",
- "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.2.zip",
- "notes": ""
+ "version": "2.2.3",
+ "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.3.zip",
+ "notes": "Видеокарта: исправлен конфликт CUDA — onnxruntime теперь ставится под CUDA 12, как PyTorch (раньше тянулся под CUDA 13 и разделение падало на процессор). Кнопка «Очистить место». Понятные сообщения про Pro-ключ. Барабаны по элементам: бочка, снейр, клэп, хэты отдельными дорожками + чистый MIDI."
 }
