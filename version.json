@@ -1,5 +1,5 @@
 {
  "version": "2.2.2",
  "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.2.zip",
- "notes": "Барабаны по элементам: бочка, снейр, клэп, хэты отдельными дорожками + чистый MIDI по каждому элементу. Фикс видеокарты (CUDA), кнопка отмены, ручная проверка обновлений."
+ "notes": ""
 }
