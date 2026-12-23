@@ -1,5 +1,5 @@
 {
- "version": "2.2.3",
- "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.3.zip",
- "notes": "1. После обновления обязательно жми «Починить видеокарту» — обновление меняет только код, а CUDA переставляется этой кнопкой. Теперь она поставит onnxruntime под CUDA 12, без конфликта.\n\n\n2. Перезапусти, разбери любой трек. В логе ищи RoFormer: видеокарта (CUDA) и чтобы НЕ было строчек Failed to load cublas...dll. Скорость должна подскочить в разы."
+ "version": "2.2.4",
+ "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.4.zip",
+ "notes": "Чище разделение: «Ультра» теперь считает в полной точности (меньше шума в вокале и инструментале), у стемов больше перекрытие и проходов — меньше артефактов. Новая дорожка «Сухой инструментал» (минус без реверба)."
 }
