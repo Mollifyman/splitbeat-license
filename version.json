@@ -1,5 +1,5 @@
 {
- "version": "2.2.4",
- "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.4.zip",
- "notes": "Чище разделение: «Ультра» теперь считает в полной точности (меньше шума в вокале и инструментале), у стемов больше перекрытие и проходов — меньше артефактов. Новая дорожка «Сухой инструментал» (минус без реверба)."
+ "version": "2.2.5",
+ "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.5.zip",
+ "notes": "Новогодний вид: фиолетово-розовая гамма, белые надписи, снег. Исправлено определение BPM (больше не путает доли — например 78 вместо 104) и точнее тональность."
 }
