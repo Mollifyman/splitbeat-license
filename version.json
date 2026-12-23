@@ -1,5 +1,5 @@
 {
- "version": "2.2.14",
- "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.14.zip",
- "notes": "🚨 SplitBeat 2.2.14 — СРОЧНОЕ ОБНОВЛЕНИЕ\n\n🔊 Починён плеер: если звуковое устройство не открылось, кнопка воспроизведения переоткрывает его и показывает причину, а не молчит.\n🎨 Убрана тёмная подложка под плеером, интерфейс стал чище.\n\nОбновитесь: кнопка «Проверить обновление» в меню ⚙."
+ "version": "2.2.15",
+ "url": "https://raw.githubusercontent.com/Mollifyman/splitbeat-license/main/builds/SplitBeat_2.2.15.zip",
+ "notes": ""
 }
